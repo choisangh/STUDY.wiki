@@ -1,5 +1,5 @@
 # Welcome to the ✏️STUDY wiki!
-* 
+* 금융 데이터 분석 공부한 내용들 정리
 * 
 
 
